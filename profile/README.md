@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 RAI Studio · Xiaohongshu AI Infrastructure
+# 🤖 RAI Studio · <img src="./assets/xiaohongshu-logo.svg" alt="Xiaohongshu" height="30" valign="middle" /> AI Infrastructure
 
 **Building Leading & Developer-Friendly AI Large Model Full-Stack Infrastructure**
 
