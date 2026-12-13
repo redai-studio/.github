@@ -19,7 +19,6 @@ We build across three layers — **compute, frameworks, and platforms** — to s
 ## 🔥 What's New
 
 - **Dec 2026 — [RedRSI-RL](https://github.com/redai-studio/RedRSI-RL) & [RedRSI-Serve](https://github.com/redai-studio/RedRSI-Serve) are open-sourced!** Our recursive self-improvement frameworks bring self-evolving multi-agent auto-tuning to both post-training / RL infrastructure and production LLM serving across heterogeneous GPUs and Ascend NPUs.
-- **Community — [Relax Contributor Program (Phase 2)](https://github.com/redai-studio/community) is live!** Explore open tasks, contribution guides, and community activities in [`redai-studio/community`](https://github.com/redai-studio/community).
 - **2026 Accepted Papers** — **HiSVD** (ACL 2026), **HYPIC** (ATC 2026), and **Hint Tuning** (NeurIPS 2026) with code publicly released.
 
 ## 🚀 Our Mission
