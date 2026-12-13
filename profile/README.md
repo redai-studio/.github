@@ -12,33 +12,18 @@
 
 ## 🏠 Who We Are
 
-We are the **AI Infrastructure Team at Xiaohongshu (Rednote)**, responsible for the company's end-to-end infrastructure for large models.
+We are the **AI Infrastructure Team at Xiaohongshu (Rednote)**, building the company's end-to-end LLM infrastructure across compute, frameworks, and platforms — spanning training, compression, serving, and agent applications for high efficiency, low cost, and reliable delivery at scale.
 
-We build across three layers — **compute, frameworks, and platforms** — to support model training, compression, deployment, online and offline serving, and agent development and publishing. Our work helps teams turn model capabilities into production applications with greater efficiency, lower cost, reliable operation, and repeatable delivery at scale.
+> **Our Mission:** Build Xiaohongshu's foundation for productivity in the AI era — making AI as reliable, efficient, and accessible as water and electricity for every scenario.
+
+<p align="center">
+  <img src="./assets/infrastructure-stack.svg" alt="RAI Studio Infrastructure Stack" width="100%" />
+</p>
 
 ## 🔥 What's New
 
 - **Dec 2026 — [RedRSI-RL](https://github.com/redai-studio/RedRSI-RL) & [RedRSI-Serve](https://github.com/redai-studio/RedRSI-Serve) are open-sourced!** Our recursive self-improvement frameworks bring self-evolving multi-agent auto-tuning to both post-training / RL infrastructure and production LLM serving across heterogeneous GPUs and Ascend NPUs.
 - **2026 Accepted Papers** — **HiSVD** (ACL 2026), **HYPIC** (ATC 2026), and **Hint Tuning** (NeurIPS 2026) with code publicly released.
-
-## 🚀 Our Mission
-
-> Build Xiaohongshu's foundation for productivity in the AI era — making AI as reliable, efficient, and accessible as water and electricity for every business scenario.
-
-We believe better models need infrastructure that consistently turns their capabilities into real-world value. We focus on:
-
-- 💡 **Faster experimentation and delivery** — Help teams validate ideas, produce models, and deploy AI applications through a unified toolchain.
-- 🪶 **Efficient compute and execution** — Improve resource utilization through unified GPU scheduling, heterogeneous hardware support, and training and inference optimization.
-- 🧮 **Reliable services at scale** — Build dependable model services and observable agent applications that can grow with demand.
-- 🌍 **Open collaboration and research** — Share reusable systems and research with the community, and advance AI infrastructure together.
-
-## 📦 Our Infrastructure Stack
-
-RAI Studio connects the compute foundation, model frameworks, and developer platforms through five complementary layers:
-
-<p align="center">
-  <img src="./assets/infrastructure-stack.svg" alt="RAI Studio Infrastructure Stack" width="100%" />
-</p>
 
 ## 🧪 Open Source & Research
 
