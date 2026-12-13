@@ -40,7 +40,7 @@ RAI Studio connects the compute foundation, model frameworks, and developer plat
   <img src="./assets/infrastructure-stack.svg" alt="RAI Studio Infrastructure Stack" width="100%" />
 </p>
 
-## 🧪 Research & Open Source
+## 🧪 Open Source & Research
 
 ### Open-Source Frameworks
 
