@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#fff7f5"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="6%" r="36%">
+      <stop offset="0%" stop-color="#ff2442" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ff2442" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gAgent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff2442"/>
+      <stop offset="100%" stop-color="#ff6675"/>
+    </linearGradient>
+    <linearGradient id="gModel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ed7600"/>
+      <stop offset="100%" stop-color="#ffbd63"/>
+    </linearGradient>
+    <linearGradient id="gPlatform" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a9b45"/>
+      <stop offset="100%" stop-color="#8ee068"/>
+    </linearGradient>
+    <linearGradient id="gRuntime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2f6df6"/>
+      <stop offset="100%" stop-color="#77a7ff"/>
+    </linearGradient>
+    <linearGradient id="gInfra" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7048e8"/>
+      <stop offset="100%" stop-color="#a88cff"/>
+    </linearGradient>
+    <linearGradient id="footerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff2442" stop-opacity="0.07"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#ff2442" stop-opacity="0.07"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-10%" width="108%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1f232d" flood-opacity="0.05"/>
+    </filter>
+    <filter id="pillShadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#ff2442" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="780" rx="20" fill="url(#bgGrad)"/>
+  <rect width="1200" height="780" rx="20" fill="url(#topGlow)"/>
+
+  <!-- Subtle decorative ellipses behind header -->
+  <g fill="none" stroke="#ff2442" stroke-opacity="0.05" stroke-width="1.5">
+    <ellipse cx="600" cy="110" rx="180" ry="52"/>
+    <ellipse cx="600" cy="110" rx="260" ry="74"/>
+    <ellipse cx="600" cy="110" rx="340" ry="96"/>
+    <ellipse cx="600" cy="110" rx="420" ry="116"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="520" y="22" width="160" height="32" rx="16" fill="#ff2442" filter="url(#pillShadow)"/>
+  <text x="600" y="43" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800" letter-spacing="0.5">Xiaohongshu</text>
+
+  <text x="600" y="114" text-anchor="middle" font-size="60" font-weight="900" letter-spacing="-2">
+    <tspan fill="#ff2442">RAI</tspan><tspan fill="#20232d"> Studio</tspan>
+  </text>
+  <text x="600" y="144" text-anchor="middle" fill="#171923" font-size="20" font-weight="800" letter-spacing="0.8">Xiaohongshu AI Infrastructure</text>
+  <text x="600" y="168" text-anchor="middle" fill="#4a5568" font-size="14" font-weight="500">Making AI as reliable, efficient, and accessible as water and electricity for every scenario</text>
+
+  <!-- 6 Scenarios Row -->
+  <g transform="translate(0, 192)">
+    <g transform="translate(115, 0)">
+      <rect x="-20" y="0" width="40" height="40" rx="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.18" filter="url(#cardShadow)"/>
+      <g transform="translate(-10, 10) scale(0.83)" fill="none" stroke="#ff2442" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18h6M10 22h4M8.5 14.5a6 6 0 1 1 7 0c-.9.7-1.5 1.7-1.5 2.5h-4c0-.8-.6-1.8-1.5-2.5Z"/>
+      </g>
+      <text x="0" y="58" text-anchor="middle" fill="#171923" font-size="12.5" font-weight="700">Content Creation</text>
+    </g>
+    <g transform="translate(309, 0)">
+      <rect x="-20" y="0" width="40" height="40" rx="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.18" filter="url(#cardShadow)"/>
+      <g transform="translate(-10, 10) scale(0.83)" fill="none" stroke="#ff2442" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="10.5" cy="10.5" r="6"/><path d="M16 16l4 4"/>
+      </g>
+      <text x="0" y="58" text-anchor="middle" fill="#171923" font-size="12.5" font-weight="700">Smart Search</text>
+    </g>
+    <g transform="translate(503, 0)">
+      <rect x="-20" y="0" width="40" height="40" rx="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.18" filter="url(#cardShadow)"/>
+      <g transform="translate(-10, 10) scale(0.83)" fill="none" stroke="#ff2442" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 8h10M7 12h6M12 20H7a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v5M16 17h5M18.5 14.5v5"/>
+      </g>
+      <text x="0" y="58" text-anchor="middle" fill="#171923" font-size="12.5" font-weight="700">Community</text>
+    </g>
+    <g transform="translate(697, 0)">
+      <rect x="-20" y="0" width="40" height="40" rx="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.18" filter="url(#cardShadow)"/>
+      <g transform="translate(-10, 10) scale(0.83)" fill="none" stroke="#ff2442" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 20V9M12 20V4M19 20v-7M3 20h18"/>
+      </g>
+      <text x="0" y="58" text-anchor="middle" fill="#171923" font-size="12.5" font-weight="700">Marketing</text>
+    </g>
+    <g transform="translate(891, 0)">
+      <rect x="-20" y="0" width="40" height="40" rx="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.18" filter="url(#cardShadow)"/>
+      <g transform="translate(-10, 10) scale(0.83)" fill="none" stroke="#ff2442" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 14l5 5L20 6M13 5h6v6"/>
+      </g>
+      <text x="0" y="58" text-anchor="middle" fill="#171923" font-size="12.5" font-weight="700">Operations</text>
+    </g>
+    <g transform="translate(1085, 0)">
+      <rect x="-20" y="0" width="40" height="40" rx="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.18" filter="url(#cardShadow)"/>
+      <g transform="translate(-10, 10) scale(0.83)" fill="none" stroke="#ff2442" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/>
+      </g>
+      <text x="0" y="58" text-anchor="middle" fill="#171923" font-size="12.5" font-weight="700">More Scenarios</text>
+    </g>
+  </g>
+
+  <!-- Slogan Pill -->
+  <rect x="315" y="266" width="570" height="32" rx="16" fill="#ffffff" fill-opacity="0.85" stroke="#ff2442" stroke-opacity="0.38" filter="url(#cardShadow)"/>
+  <text x="600" y="287" text-anchor="middle" fill="#7a1020" font-size="13.5" font-weight="700" letter-spacing="0.4">Unified Platform   |   Reliable   |   Efficient Production   |   Continuous Evolution</text>
+
+  <!-- Layer 1: Agent -->
+  <g transform="translate(30, 312)">
+    <rect x="0" y="0" width="182" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#ff2442" stroke-opacity="0.14" filter="url(#cardShadow)"/>
+    <rect x="12" y="14" width="44" height="44" rx="12" fill="url(#gAgent)"/>
+    <g transform="translate(23, 25) scale(0.92)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="7" width="16" height="12" rx="3"/><path d="M9 12h.01M15 12h.01M12 4v3M8 16h8"/>
+    </g>
+    <text x="66" y="34" fill="#171923" font-size="19" font-weight="900">Agent</text>
+    <text x="66" y="52" fill="#4a5568" font-size="11.5" font-weight="600">Applications</text>
+
+    <rect x="190" y="0" width="778" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#ff2442" stroke-opacity="0.14" filter="url(#cardShadow)"/>
+    <text x="204" y="31" fill="#ff2442" font-size="14.5" font-weight="800">Agent Infrastructure</text>
+    <text x="204" y="51" fill="#303947" font-size="12" font-weight="600">AgentSphere Platform</text>
+
+    <g transform="translate(396, 20)" font-size="10.8" font-weight="650" fill="#1f2937" text-anchor="middle">
+      <rect x="0" y="0" width="104" height="32" rx="7" fill="#ff2442" fill-opacity="0.095"/><text x="52" y="20">Orchestration</text>
+      <rect x="110" y="0" width="104" height="32" rx="7" fill="#ff2442" fill-opacity="0.095"/><text x="162" y="20">Skills &amp; Tools</text>
+      <rect x="220" y="0" width="124" height="32" rx="7" fill="#ff2442" fill-opacity="0.095"/><text x="282" y="20">Knowledge &amp; Memory</text>
+      <rect x="350" y="0" width="106" height="32" rx="7" fill="#ff2442" fill-opacity="0.095"/><text x="403" y="20">Eval &amp; Evolution</text>
+      <rect x="462" y="0" width="98" height="32" rx="7" fill="#ff2442" fill-opacity="0.095"/><text x="511" y="20">Observability</text>
+    </g>
+
+    <rect x="976" y="0" width="164" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#ff2442" stroke-opacity="0.14" filter="url(#cardShadow)"/>
+    <text x="1058" y="32" text-anchor="middle" fill="#ff2442" font-size="12.5" font-weight="800">Build &amp; Deliver</text>
+    <text x="1058" y="50" text-anchor="middle" fill="#ff2442" font-size="12.5" font-weight="800">AI Apps at Scale</text>
+  </g>
+
+  <!-- Layer 2: Model -->
+  <g transform="translate(30, 392)">
+    <rect x="0" y="0" width="182" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#ed7600" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <rect x="12" y="14" width="44" height="44" rx="12" fill="url(#gModel)"/>
+    <g transform="translate(23, 25) scale(0.92)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z M4 7.5l8 4.5 8-4.5M12 12v9"/>
+    </g>
+    <text x="66" y="34" fill="#171923" font-size="19" font-weight="900">Model</text>
+    <text x="66" y="52" fill="#4a5568" font-size="11.5" font-weight="600">Model Services</text>
+
+    <rect x="190" y="0" width="778" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#ed7600" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <text x="204" y="31" fill="#ed7600" font-size="14.5" font-weight="800">LLM MaaS System</text>
+    <text x="204" y="51" fill="#303947" font-size="12" font-weight="600">RedTokenHub APIs</text>
+
+    <g transform="translate(396, 20)" font-size="10.8" font-weight="650" fill="#1f2937" text-anchor="middle">
+      <rect x="0" y="0" width="112" height="32" rx="7" fill="#ff7a00" fill-opacity="0.105"/><text x="56" y="20">Model Onboarding</text>
+      <rect x="118" y="0" width="102" height="32" rx="7" fill="#ff7a00" fill-opacity="0.105"/><text x="169" y="20">Smart Routing</text>
+      <rect x="226" y="0" width="108" height="32" rx="7" fill="#ff7a00" fill-opacity="0.105"/><text x="280" y="20">KV Cache Reuse</text>
+      <rect x="340" y="0" width="110" height="32" rx="7" fill="#ff7a00" fill-opacity="0.105"/><text x="395" y="20">High Availability</text>
+      <rect x="456" y="0" width="104" height="32" rx="7" fill="#ff7a00" fill-opacity="0.105"/><text x="508" y="20">Elastic Scaling</text>
+    </g>
+
+    <rect x="976" y="0" width="164" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#ed7600" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <text x="1058" y="32" text-anchor="middle" fill="#ed7600" font-size="12.5" font-weight="800">Stable &amp; Efficient</text>
+    <text x="1058" y="50" text-anchor="middle" fill="#ed7600" font-size="12.5" font-weight="800">Model Supply</text>
+  </g>
+
+  <!-- Layer 3: Platform -->
+  <g transform="translate(30, 472)">
+    <rect x="0" y="0" width="182" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#1a9b45" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <rect x="12" y="14" width="44" height="44" rx="12" fill="url(#gPlatform)"/>
+    <g transform="translate(23, 25) scale(0.92)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 6h14M5 12h14M5 18h14"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="11" cy="18" r="2"/>
+    </g>
+    <text x="66" y="34" fill="#171923" font-size="19" font-weight="900">Platform</text>
+    <text x="66" y="52" fill="#4a5568" font-size="11.5" font-weight="600">Model Production</text>
+
+    <rect x="190" y="0" width="778" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#1a9b45" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <text x="204" y="31" fill="#1a9b45" font-size="14.5" font-weight="800">Model Lifecycle</text>
+    <text x="204" y="51" fill="#303947" font-size="12" font-weight="600">QuickSilver Platform</text>
+
+    <g transform="translate(396, 20)" font-size="10.8" font-weight="650" fill="#1f2937" text-anchor="middle">
+      <rect x="0" y="0" width="114" height="32" rx="7" fill="#25b84a" fill-opacity="0.105"/><text x="57" y="20">Data Management</text>
+      <rect x="120" y="0" width="106" height="32" rx="7" fill="#25b84a" fill-opacity="0.105"/><text x="173" y="20">Model Training</text>
+      <rect x="232" y="0" width="104" height="32" rx="7" fill="#25b84a" fill-opacity="0.105"/><text x="284" y="20">Compression</text>
+      <rect x="342" y="0" width="106" height="32" rx="7" fill="#25b84a" fill-opacity="0.105"/><text x="395" y="20">Deployment</text>
+      <rect x="454" y="0" width="106" height="32" rx="7" fill="#25b84a" fill-opacity="0.105"/><text x="507" y="20">Evaluation</text>
+    </g>
+
+    <rect x="976" y="0" width="164" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#1a9b45" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <text x="1058" y="32" text-anchor="middle" fill="#1a9b45" font-size="12.5" font-weight="800">End-to-End</text>
+    <text x="1058" y="50" text-anchor="middle" fill="#1a9b45" font-size="12.5" font-weight="800">Model Toolchain</text>
+  </g>
+
+  <!-- Layer 4: Runtime -->
+  <g transform="translate(30, 552)">
+    <rect x="0" y="0" width="182" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#2f6df6" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <rect x="12" y="14" width="44" height="44" rx="12" fill="url(#gRuntime)"/>
+    <g transform="translate(23, 25) scale(0.92)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m13 2-9 12h7l-1 8 10-13h-7l0-7Z"/>
+    </g>
+    <text x="66" y="34" fill="#171923" font-size="19" font-weight="900">Runtime</text>
+    <text x="66" y="52" fill="#4a5568" font-size="11.5" font-weight="600">Core Frameworks</text>
+
+    <rect x="190" y="0" width="778" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#2f6df6" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <text x="204" y="31" fill="#2f6df6" font-size="14.5" font-weight="800">High-Perf Runtimes</text>
+    <text x="204" y="51" fill="#303947" font-size="12" font-weight="600">Relax · RedSlim · rLLM</text>
+
+    <g transform="translate(396, 20)" font-size="10.8" font-weight="650" fill="#1f2937" text-anchor="middle">
+      <rect x="0" y="0" width="104" height="32" rx="7" fill="#2f6df6" fill-opacity="0.095"/><text x="52" y="20">Fast Training</text>
+      <rect x="110" y="0" width="104" height="32" rx="7" fill="#2f6df6" fill-opacity="0.095"/><text x="162" y="20">Compression</text>
+      <rect x="220" y="0" width="106" height="32" rx="7" fill="#2f6df6" fill-opacity="0.095"/><text x="273" y="20">Fast Inference</text>
+      <rect x="332" y="0" width="112" height="32" rx="7" fill="#2f6df6" fill-opacity="0.095"/><text x="388" y="20">Multi-Hardware</text>
+      <rect x="450" y="0" width="110" height="32" rx="7" fill="#2f6df6" fill-opacity="0.095"/><text x="505" y="20">Out-of-the-Box</text>
+    </g>
+
+    <rect x="976" y="0" width="164" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#2f6df6" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <text x="1058" y="32" text-anchor="middle" fill="#2f6df6" font-size="12.5" font-weight="800">Unlock Hardware</text>
+    <text x="1058" y="50" text-anchor="middle" fill="#2f6df6" font-size="12.5" font-weight="800">Performance</text>
+  </g>
+
+  <!-- Layer 5: Infra -->
+  <g transform="translate(30, 632)">
+    <rect x="0" y="0" width="182" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#7048e8" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <rect x="12" y="14" width="44" height="44" rx="12" fill="url(#gInfra)"/>
+    <g transform="translate(23, 25) scale(0.92)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="3" width="16" height="7" rx="2"/><rect x="4" y="14" width="16" height="7" rx="2"/><path d="M8 6.5h.01M8 17.5h.01M12 6.5h4M12 17.5h4"/>
+    </g>
+    <text x="66" y="34" fill="#171923" font-size="19" font-weight="900">Infra</text>
+    <text x="66" y="52" fill="#4a5568" font-size="11.5" font-weight="600">Compute Base</text>
+
+    <rect x="190" y="0" width="778" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#7048e8" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <text x="204" y="31" fill="#7048e8" font-size="14.5" font-weight="800">Heterogeneous Compute</text>
+    <text x="204" y="51" fill="#303947" font-size="12" font-weight="600">Multi-Chip &amp; Multi-Region</text>
+
+    <g transform="translate(396, 20)" font-size="10.8" font-weight="650" fill="#1f2937" text-anchor="middle">
+      <rect x="0" y="0" width="94" height="32" rx="7" fill="#7048e8" fill-opacity="0.095"/><text x="47" y="20">Multi-Chip</text>
+      <rect x="100" y="0" width="100" height="32" rx="7" fill="#7048e8" fill-opacity="0.095"/><text x="150" y="20">Multi-Region</text>
+      <rect x="206" y="0" width="124" height="32" rx="7" fill="#7048e8" fill-opacity="0.095"/><text x="268" y="20">Unified Scheduling</text>
+      <rect x="336" y="0" width="108" height="32" rx="7" fill="#7048e8" fill-opacity="0.095"/><text x="390" y="20">Elastic Compute</text>
+      <rect x="450" y="0" width="110" height="32" rx="7" fill="#7048e8" fill-opacity="0.095"/><text x="505" y="20">Cluster Efficiency</text>
+    </g>
+
+    <rect x="976" y="0" width="164" height="72" rx="12" fill="#ffffff" fill-opacity="0.9" stroke="#7048e8" stroke-opacity="0.16" filter="url(#cardShadow)"/>
+    <text x="1058" y="32" text-anchor="middle" fill="#7048e8" font-size="12.5" font-weight="800">Scalable &amp; Diverse</text>
+    <text x="1058" y="50" text-anchor="middle" fill="#7048e8" font-size="12.5" font-weight="800">Compute Supply</text>
+  </g>
+
+  <!-- Footer Principles Bar -->
+  <g transform="translate(30, 716)">
+    <rect x="0" y="0" width="1140" height="48" rx="14" fill="url(#footerGrad)" stroke="#ff2442" stroke-opacity="0.1"/>
+    <g transform="translate(105, 24)">
+      <circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.2"/>
+      <text x="0" y="4" text-anchor="middle" fill="#ff2442" font-size="13" font-weight="900">○</text>
+      <text x="20" y="4" fill="#171923" font-size="12" font-weight="750">Open Ecosystem</text>
+    </g>
+    <g transform="translate(325, 24)">
+      <circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.2"/>
+      <text x="0" y="4" text-anchor="middle" fill="#ff2442" font-size="13" font-weight="900">✦</text>
+      <text x="20" y="4" fill="#171923" font-size="12" font-weight="750">Tech Innovation</text>
+    </g>
+    <g transform="translate(545, 24)">
+      <circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.2"/>
+      <text x="0" y="4" text-anchor="middle" fill="#ff2442" font-size="13" font-weight="900">∞</text>
+      <text x="20" y="4" fill="#171923" font-size="12" font-weight="750">High Reliability</text>
+    </g>
+    <g transform="translate(765, 24)">
+      <circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.2"/>
+      <text x="0" y="4" text-anchor="middle" fill="#ff2442" font-size="13" font-weight="900">↗</text>
+      <text x="20" y="4" fill="#171923" font-size="12" font-weight="750">Resource Efficiency</text>
+    </g>
+    <g transform="translate(975, 24)">
+      <circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#ff2442" stroke-opacity="0.2"/>
+      <text x="0" y="4" text-anchor="middle" fill="#ff2442" font-size="13" font-weight="900">△</text>
+      <text x="20" y="4" fill="#171923" font-size="12" font-weight="750">Continuous Evolution</text>
+    </g>
+  </g>
+</svg>

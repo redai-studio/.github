@@ -5,7 +5,7 @@
 **Building Leading & Developer-Friendly AI Large Model Full-Stack Infrastructure**
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-❤-red?style=flat-square)](https://github.com/redai-studio)
-[![Community](https://img.shields.io/badge/Community-Welcome-brightgreen?style=flat-square)](https://github.com/redai-studio)
+[![Community](https://img.shields.io/badge/Community-Welcome-brightgreen?style=flat-square)](https://github.com/redai-studio/community)
 [![AI Infra](https://img.shields.io/badge/AI-Infra-blue?style=flat-square)](https://github.com/redai-studio)
 
 </div>
@@ -15,6 +15,12 @@
 We are the **AI Infrastructure Team at Xiaohongshu (Rednote)**, responsible for the company's end-to-end infrastructure for large models.
 
 We build across three layers — **compute, frameworks, and platforms** — to support model training, compression, deployment, online and offline serving, and agent development and publishing. Our work helps teams turn model capabilities into production applications with greater efficiency, lower cost, reliable operation, and repeatable delivery at scale.
+
+## 🔥 What's New
+
+- **Dec 2026 — [RedRSI-RL](https://github.com/redai-studio/RedRSI-RL) & [RedRSI-Serve](https://github.com/redai-studio/RedRSI-Serve) are open-sourced!** Our recursive self-improvement frameworks bring self-evolving multi-agent auto-tuning to both post-training / RL infrastructure and production LLM serving across heterogeneous GPUs and Ascend NPUs.
+- **Community — [Relax Contributor Program (Phase 2)](https://github.com/redai-studio/community) is live!** Explore open tasks, contribution guides, and community activities in [`redai-studio/community`](https://github.com/redai-studio/community).
+- **2026 Accepted Papers** — **HiSVD** (ACL 2026), **HYPIC** (ATC 2026), and **Hint Tuning** (NeurIPS 2026) with code publicly released.
 
 ## 🚀 Our Mission
 
@@ -31,38 +37,38 @@ We believe better models need infrastructure that consistently turns their capab
 
 RAI Studio connects the compute foundation, model frameworks, and developer platforms through five complementary layers:
 
-| Layer | Products & Capabilities | What It Enables |
+<p align="center">
+  <img src="./assets/infrastructure-stack.svg" alt="RAI Studio Infrastructure Stack" width="100%" />
+</p>
+
+## 🧪 Research & Open Source
+
+### Open-Source Frameworks
+
+| Framework | Focus | Links |
 |---|---|---|
-| **Agent applications** | **AgentSphere** platform: agent orchestration, workflows and tools, knowledge and memory, application publishing, observability and evaluation| Build, publish, and operate agent applications |
-| **Model services** | **Red Token Hub**: online and offline model services, model onboarding, routing and scheduling, KV cache reuse, high availability, and elastic scaling | Reliable and efficient Model-as-a-Service (MaaS) |
-| **Model production** | **QuickSilver**: data management, training, compression, deployment, and evaluation | A unified toolchain across the model lifecycle |
-| **Frameworks & runtimes** | 🚄 **Relax**, ✂️ **RedSlim**, 🚀  **rLLM**: our framework portfolio spanning model training, compression, and inference | Accelerate model production and execution across heterogeneous hardware |
-| **Compute infrastructure** | Unified management and scheduling across accelerator types and regions, elastic resource allocation, and cluster efficiency optimization | Scalable compute capacity and better resource utilization |
+| **Relax** | Asynchronous reinforcement learning engine for omni-modal post-training at scale (text, image, video, audio) | [Code](https://github.com/redai-studio/Relax) · [Docs](https://redai-studio.github.io/Relax) · [Paper](https://arxiv.org/abs/2604.11554) |
+| **RedRSI-Serve** | Self-evolving multi-agent auto-tuning system for production LLM inference across heterogeneous GPUs and Ascend NPUs | [Code](https://github.com/redai-studio/RedRSI-Serve) |
+| **RedRSI-RL** | Recursive self-improvement framework for post-training and RL infrastructure via cross-task experience memory, multi-agent parallel orchestration, and in-engine hot-tuning | [Code](https://github.com/redai-studio/RedRSI-RL) |
 
+### Selected Publications
 
-## 📦 Research & Open Source
-
-Our open-source work spans reinforcement learning, model compression, efficient inference, reasoning, and computer-use agents.
-
-| Project | Focus | Links |
-|---|---|---|
-| **Relax** | Asynchronous reinforcement learning for omni-modal post-training at scale | [Code](https://github.com/redai-studio/Relax) · [Paper](https://arxiv.org/abs/2604.11554) |
-| **HiSVD** | Hierarchical low-rank model compression guided by information capacity and spectral structure | [Code](https://github.com/redai-studio/HiSVD) · [Paper](https://openreview.net/forum?id=oR0gL0HGnf) |
-| **PIPO — Pair-In, Pair-Out** | Latent multi-token prediction for efficient large language models | [Code](https://github.com/redai-studio/PIPO) · [Paper](https://arxiv.org/abs/2605.27255) |
-| **Hint Tuning** | Improving reasoning with less training data | [Code](https://github.com/redai-studio/hint-tuning) · [Paper](https://arxiv.org/abs/2605.08665) |
-| **HYPIC** | Position-independent caching for faster hybrid-attention model serving | [Code](https://github.com/redai-studio/HYPIC) · [Paper](https://arxiv.org/abs/2607.01299) |
-| **Hybrid Routing Agent** | Tool use and multimodal context management for hybrid GUI–MCP computer-use agents | [Code](https://github.com/redai-studio/hybrid-routing-agent) · [Paper](https://arxiv.org/abs/2608.03327) |
+| Paper | Venue | Focus | Links |
+|---|---|---|---|
+| **HiSVD** | ACL 2026 | Principled low-rank approximation of LLMs via hierarchical modeling of information capacity and spectral structure | [Code](https://github.com/redai-studio/HiSVD) · [Paper](https://aclanthology.org/2026.acl-long.946/) |
+| **HYPIC** | ATC 2026 | Position-independent caching for hybrid-attention LLM serving | [Code](https://github.com/redai-studio/HYPIC) · [Paper](https://arxiv.org/abs/2607.01299) |
+| **Hint Tuning** | NeurIPS 2026 | Data-efficient reasoning depth calibration for large reasoning models | [Code](https://github.com/redai-studio/hint-tuning) · [Paper](https://arxiv.org/abs/2605.08665) |
 
 ## 🤝 Get Involved
 
 We welcome developers and researchers working on efficient, reliable AI infrastructure.
 
-- 🚀 **Try a project:** Start with its README for setup, examples, and supported configurations.
+- 🌍 **Join the community:** Start with [`redai-studio/community`](https://github.com/redai-studio/community) for contributor programs, open tasks, and collaboration guidelines.
+- 🚀 **Try a project:** Start with its README or the [Relax Documentation](https://redai-studio.github.io/Relax) for setup, examples, and supported configurations.
 - 🐛 **Report a problem:** Open an issue in the relevant repository with reproduction steps.
-- 💬 **Share an idea:** Open an issue with a concrete proposal or feedback.
+- 💬 **Share an idea:** Join [Relax Discussions](https://github.com/redai-studio/Relax/discussions) or open an issue with a concrete proposal or feedback.
 - 🔧 **Contribute:** Submit code, documentation, examples, or reproducible benchmarks, following the repository's contribution guidance where available.
 - 📚 **Build on our research:** Read the linked papers and use each project's citation instructions when referencing the work.
-
 - 🌟 **Spread the word:** Star and share projects you find useful.
 
 Browse [all RAI Studio repositories](https://github.com/orgs/redai-studio/repositories) to find a project that matches your interests.
